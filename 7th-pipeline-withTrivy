@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        DOCKER_IMAGE = "vikas4cloud/devopsexamapp:latest"
+        DOCKER_IMAGE = "varun121996/devsecopsamapp:latest"
         SCANNER_HOME = tool 'sonar-scanner'
     }
 
